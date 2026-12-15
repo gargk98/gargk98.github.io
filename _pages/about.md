@@ -40,6 +40,7 @@ redirect_from:
   <ul class="hp2-lines">
     <li><strong>Selected work:</strong> <a href="/research/">Job market paper on flood insurance</a> · <a href="/projects/">Predicting corporate default (Python, XGBoost)</a></li>
     <li><strong>Research interests:</strong> industrial organization, insurance and credit markets, information frictions</li>
+    <li><strong>Awards and honors:</strong> Outstanding Graduate Teaching Assistant Award, Department of Economics, Texas A&amp;M (2026) · Lechner Graduate Grant (2022–23)</li>
   </ul>
   <p class="hp2-outside">Outside of research, I enjoy variant Sudoku puzzles, particularly the style featured on <a href="https://www.youtube.com/@CrackingTheCryptic">Cracking the Cryptic</a> and <a href="https://logic-masters.de/">Logic Masters Germany</a>.</p>
 </div>
